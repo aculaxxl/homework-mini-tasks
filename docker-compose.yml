@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    container_name: homework_app
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./app:/app
+    command: python main.py
